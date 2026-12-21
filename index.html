@@ -7,7 +7,7 @@
   <title>Sahana N | Software Engineering Student</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -16,12 +16,11 @@
 
   <header class="site-header" id="home">
     <nav class="navbar container" aria-label="Primary navigation">
-      <a class="brand" href="#home" aria-label="Sahana N home">SN<span>.</span></a>
+      <a class="brand" href="#home" aria-label="Sahana N home">Sahana N.</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
+        <span></span><span></span>
       </button>
       <div class="nav-menu" id="nav-menu">
-        <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#skills" class="nav-link">Skills</a>
@@ -32,217 +31,178 @@
   </header>
 
   <main id="main-content">
-    <section class="hero section" aria-labelledby="hero-title">
-      <div class="hero-grid container">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Hello, I'm</p>
-          <h1 id="hero-title">Sahana <span>N</span></h1>
-          <p class="hero-role">Information Science Student &amp; Aspiring Software Developer</p>
-          <p class="hero-tagline">Passionate about software development and problem-solving.</p>
-          <p class="hero-intro">I build practical applications, explore emerging technologies, and turn complex problems into clear, useful solutions.</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner container">
+        <p class="hero-kicker reveal">Personal portfolio / 2026</p>
+        <h1 id="hero-title" class="reveal">Sahana <em>N</em></h1>
+        <div class="hero-rule reveal" aria-hidden="true"></div>
+        <p class="hero-tagline reveal">“Passionate about software development and problem-solving.”</p>
+        <div class="hero-bottom reveal">
+          <p>I am an Information Science and Engineering student interested in software development and building practical technology solutions.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
-            <a class="button secondary" href="assets/Sahana_N_Resume.pdf" download="Sahana_N_Resume.pdf">Download Resume</a>
-            <a class="text-link" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
-        <div class="hero-visual reveal" aria-label="Initials-based profile illustration">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="profile-portrait" aria-hidden="true">
-            <span>SN</span>
-          </div>
-          <div class="location-pill">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.1 7-12A7 7 0 1 0 5 9c0 6.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
-            Mysore, Karnataka
+          <div class="hero-social">
+            <a href="https://github.com/Sahana-6271" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/in/sahana-n" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           </div>
         </div>
       </div>
+      <p class="hero-side-note" aria-hidden="true">Mysore, Karnataka · ISE Student</p>
     </section>
 
     <section class="about section" id="about" aria-labelledby="about-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">About me</p>
-          <h2 id="about-title">Curious mind. Collaborative approach.</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-card reveal">
+        <div class="section-label reveal"><span>01</span> About</div>
+        <div class="about-layout">
+          <h2 id="about-title" class="reveal">A curious student learning to make useful things.</h2>
+          <div class="about-copy reveal">
             <p>I am an Information Science and Engineering undergraduate at Vidyavardhaka College of Engineering, Mysore. My interests lie in software development, emerging technologies, and building practical solutions to real-world problems.</p>
-            <p>I bring strong analytical thinking, a quick-learning mindset, and a collaborative approach to technical work.</p>
+            <p>I enjoy working through problems, learning by doing, and collaborating with others to turn an idea into a clear and usable application.</p>
+            <a class="inline-link" href="assets/Sahana_N_Resume.pdf" download="Sahana_N_Resume.pdf">Download resume <span aria-hidden="true">↓</span></a>
           </div>
-          <dl class="facts-grid reveal">
-            <div><dt>Based in</dt><dd>Mysore, Karnataka, India</dd></div>
-            <div><dt>Current role</dt><dd>Student</dd></div>
-            <div><dt>Focus</dt><dd>Software Development</dd></div>
-            <div><dt>Current semester</dt><dd>5th Semester</dd></div>
-          </dl>
         </div>
       </div>
     </section>
 
     <section class="education section" id="education" aria-labelledby="education-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Education</p>
-          <h2 id="education-title">Academic journey</h2>
+        <div class="section-label reveal"><span>02</span> Education</div>
+        <div class="education-layout">
+          <h2 id="education-title" class="reveal">The current chapter.</h2>
+          <article class="education-entry reveal">
+            <div class="education-year">2024—2028</div>
+            <div class="education-details">
+              <p class="education-institution">Vidyavardhaka College of Engineering, Mysore</p>
+              <h3>Bachelor of Engineering</h3>
+              <p>Information Science and Engineering</p>
+            </div>
+            <div class="education-cgpa">
+              <span>CGPA</span>
+              <strong>9.1</strong>
+            </div>
+          </article>
         </div>
-        <article class="education-card reveal">
-          <div class="timeline-marker" aria-hidden="true">2024</div>
-          <div class="education-content">
-            <div class="education-top">
-              <div>
-                <p class="institution">Vidyavardhaka College of Engineering, Mysore</p>
-                <h3>Bachelor of Engineering (B.E.)</h3>
-                <p class="degree">Information Science and Engineering</p>
-              </div>
-              <span class="status-badge">In progress</span>
-            </div>
-            <div class="education-meta">
-              <div><span>Duration</span><strong>2024–2028 (Expected)</strong></div>
-              <div><span>Current semester</span><strong>5th Semester</strong></div>
-              <div><span>CGPA</span><strong>9.1 <small>up to 4th semester</small></strong></div>
-            </div>
-          </div>
-        </article>
       </div>
     </section>
 
     <section class="skills section" id="skills" aria-labelledby="skills-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Capabilities</p>
-          <h2 id="skills-title">Technical toolkit</h2>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
-            <h3>Programming Languages</h3>
-            <div class="badges"><span>C</span><span>C++</span><span>Python</span><span>Java</span><span>SQL</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">◉</div>
-            <h3>Web Technologies</h3>
-            <div class="badges"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>Flask</span><span>REST APIs</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">▤</div>
+        <div class="section-label reveal"><span>03</span> Skills</div>
+        <h2 id="skills-title" class="skills-title reveal">Things I work with.</h2>
+        <div class="skills-list">
+          <div class="skill-row reveal">
+            <h3>Programming languages</h3>
+            <p>C · C++ · Python · Java · SQL</p>
+          </div>
+          <div class="skill-row reveal">
+            <h3>Web technologies</h3>
+            <p>HTML · CSS · JavaScript · React.js · Node.js · Express.js · Flask · REST APIs</p>
+          </div>
+          <div class="skill-row reveal">
             <h3>Databases</h3>
-            <div class="badges"><span>MySQL</span><span>MongoDB</span><span>SQLite</span></div>
-          </article>
-          <article class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">⌘</div>
-            <h3>Tools &amp; Frameworks</h3>
-            <div class="badges"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Cursor</span><span>Flutter</span></div>
-          </article>
-          <article class="skill-card wide reveal">
-            <div class="skill-icon" aria-hidden="true">CS</div>
-            <h3>Core Computer Science</h3>
-            <div class="badges"><span>Data Structures &amp; Algorithms</span><span>Object-Oriented Programming</span><span>Database Management Systems</span><span>Operating Systems</span><span>Computer Networks</span></div>
-          </article>
-          <article class="skill-card wide reveal">
-            <div class="skill-icon" aria-hidden="true">↔</div>
-            <h3>Soft Skills</h3>
-            <div class="badges"><span>Problem Solving</span><span>Teamwork</span><span>Communication</span></div>
-          </article>
+            <p>MySQL · MongoDB · SQLite</p>
+          </div>
+          <div class="skill-row reveal">
+            <h3>Tools &amp; frameworks</h3>
+            <p>Git · GitHub · VS Code · Cursor · Flutter</p>
+          </div>
+          <div class="skill-row reveal">
+            <h3>Core computer science</h3>
+            <p>Data Structures &amp; Algorithms · Object-Oriented Programming · Database Management Systems · Operating Systems · Computer Networks</p>
+          </div>
+          <div class="skill-row reveal">
+            <h3>Soft skills</h3>
+            <p>Problem Solving · Teamwork · Communication</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="projects section" id="projects" aria-labelledby="projects-title">
       <div class="container">
-        <div class="section-heading projects-heading reveal">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2 id="projects-title">Projects</h2>
+        <div class="section-label reveal"><span>04</span> Selected work</div>
+        <h2 id="projects-title" class="projects-title reveal">Projects</h2>
+
+        <article class="project project-one reveal">
+          <div class="project-index">01</div>
+          <div class="project-main">
+            <p class="project-type">AI / Web development · Completed</p>
+            <h3>AI Resume<br>Analyser.</h3>
           </div>
-          <p>A selection of applications where I combine software engineering fundamentals with practical problem-solving.</p>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-top">
-              <div class="project-number">01</div>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p class="project-category">AI / Web Development</p>
-            <h3>AI Resume Analyser</h3>
-            <p class="project-description">An AI-powered application that analyses resumes against job descriptions and assesses relevance through structured, actionable feedback.</p>
-            <ul class="feature-list">
+          <div class="project-details">
+            <p>An AI-powered application that analyses resumes against job descriptions and assesses relevance through structured, actionable feedback.</p>
+            <ul>
               <li>Resume upload and text extraction</li>
               <li>Gemini API integration and skill identification</li>
               <li>Missing skills and improvement suggestions</li>
             </ul>
-            <div class="project-tech"><span>React.js</span><span>Python</span><span>Flask</span><span>SQLite</span><span>Gemini API</span></div>
-            <a class="project-link" href="https://github.com/Sahana-6271/AI-Resume-Analyser" target="_blank" rel="noopener noreferrer">
-              View on GitHub
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-            </a>
-          </article>
+            <p class="project-tech">React.js · Python · Flask · SQLite · Gemini API</p>
+            <a class="project-link" href="https://github.com/Sahana-6271/AI-Resume-Analyser" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-          <article class="project-card reveal">
-            <div class="project-top">
-              <div class="project-number">02</div>
-              <span class="status-badge progress">In Progress</span>
-            </div>
-            <p class="project-category">Web Development / Healthcare</p>
-            <h3>Blood Bank Management System</h3>
-            <p class="project-description">A full-stack application for managing blood donors, patients, requests, and inventory through coordinated backend services.</p>
-            <ul class="feature-list">
+        <article class="project project-two reveal">
+          <div class="project-index">02</div>
+          <div class="project-main">
+            <p class="project-type">Web development / Healthcare · In Progress</p>
+            <h3>Blood Bank<br>Management System.</h3>
+          </div>
+          <div class="project-details">
+            <p>A full-stack application for managing blood donors, patients, requests, and inventory through coordinated backend services.</p>
+            <ul>
               <li>Donor and patient management</li>
               <li>Blood request tracking and inventory management</li>
               <li>REST APIs with MongoDB integration</li>
             </ul>
-            <div class="project-tech"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div>
-            <p class="project-note">Repository not available yet</p>
-          </article>
-        </div>
+            <p class="project-tech">MongoDB · Express.js · React.js · Node.js</p>
+            <p class="project-unavailable">Repository not available yet</p>
+          </div>
+        </article>
       </div>
     </section>
 
     <section class="contact section" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <p class="eyebrow">Get in touch</p>
-          <h2 id="contact-title">Let’s build something meaningful.</h2>
-          <p>I’m open to internship opportunities, collaborative projects, and conversations about software development.</p>
-          <a class="email-link" href="mailto:nsahana8888@gmail.com">nsahana8888@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="container">
+        <div class="section-label reveal"><span>05</span> Contact</div>
+        <div class="contact-layout">
+          <div class="contact-copy reveal">
+            <h2 id="contact-title">Let’s start a conversation.</h2>
+            <p>I’m open to internship opportunities, collaborative projects, and conversations about software development.</p>
+            <a class="email-link" href="mailto:nsahana8888@gmail.com">nsahana8888@gmail.com ↗</a>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <small class="error" id="name-error"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <small class="error" id="email-error"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <small class="error" id="message-error"></small>
+            </div>
+            <button class="button button-primary submit-button" type="submit">Send via email <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
         </div>
-        <form class="contact-form reveal" id="contact-form" novalidate>
-          <div class="field">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-            <small class="error" id="name-error"></small>
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-            <small class="error" id="email-error"></small>
-          </div>
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-            <small class="error" id="message-error"></small>
-          </div>
-          <button class="button primary submit-button" type="submit">Send via email <span aria-hidden="true">→</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>Designed and developed by Sahana N.</p>
-      <div class="social-links" aria-label="Social links">
-        <a href="https://github.com/Sahana-6271" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-        </a>
-        <a href="https://linkedin.com/in/sahana-n" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.3H3.2V21h3.3V8.3ZM4.85 3A1.93 1.93 0 1 0 4.85 6.85 1.93 1.93 0 0 0 4.85 3ZM21 13.55c0-3.84-2.05-5.63-4.78-5.63a4.14 4.14 0 0 0-3.75 2.06V8.3H9.14V21h3.33v-6.3c0-1.66.31-3.27 2.37-3.27 2.03 0 2.06 1.9 2.06 3.38V21H21v-7.45Z"/></svg>
-        </a>
-        <a href="mailto:nsahana8888@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm9 8 8-6H4l8 6Zm0 2L4 9v8h16V9l-8 6Z"/></svg>
-        </a>
+      <p>© 2026 Sahana N.</p>
+      <div class="footer-links" aria-label="Social links">
+        <a href="https://github.com/Sahana-6271" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/sahana-n" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:nsahana8888@gmail.com">Email</a>
       </div>
     </div>
   </footer>

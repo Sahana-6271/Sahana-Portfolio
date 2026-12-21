@@ -30,7 +30,7 @@ window.addEventListener("resize", () => {
 });
 
 // Update the active navigation item based on the section nearest the viewport.
-const sections = [...document.querySelectorAll("main section[id], header[id]")];
+const sections = [...document.querySelectorAll("main section[id]")];
 const sectionObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (!entry.isIntersecting) return;
